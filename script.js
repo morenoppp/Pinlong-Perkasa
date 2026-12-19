@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
-    
+
     // ================================================================ //
     // 1. LOGIKA INTERSECTION OBSERVER (REVEAL SEKALI, BEBAS JANK)      //
     // ================================================================ //
@@ -26,11 +26,11 @@ document.addEventListener("DOMContentLoaded", () => {
     // ================================================================ //
     const sourceTextElement = document.getElementById('source-text');
     const typedTextElement = document.getElementById('typed-text');
-    
+
     if (sourceTextElement && typedTextElement) {
         const textToType = sourceTextElement.textContent;
         let charIndex = 0;
-        
+
         setTimeout(() => {
             function typeWriter() {
                 if (charIndex < textToType.length) {
@@ -55,7 +55,7 @@ document.addEventListener("DOMContentLoaded", () => {
             if (targetId === '#') return;
             e.preventDefault();
             const targetElement = document.querySelector(targetId);
-            
+
             if (targetElement) {
                 targetElement.scrollIntoView({
                     behavior: 'smooth',
@@ -181,7 +181,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // 6. LOGIKA TOMBOL BACK TO TOP (PASSIVE SCROLL LISTENER)           //
     // ================================================================ //
     const backToTopBtn = document.getElementById("backToTop");
-    
+
     if (backToTopBtn) {
         let isBtnVisible = false;
         window.addEventListener("scroll", () => {

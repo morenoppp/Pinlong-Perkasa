@@ -169,7 +169,7 @@ section[id], footer[id] {
 .about-card { color: var(--white); padding: 56px 64px; border-radius: 28px; max-width: 1200px; margin: 0 auto; }
 .about-card h2 { font-size: 2.1rem; margin-bottom: 6px; font-weight: 700; text-align: center; }
 .about-card h3 { font-size: 1rem; font-weight: 600; margin-bottom: 24px; opacity: 0.88; text-align: center; }
-.about-card p { font-size: 0.96rem; line-height: 1.8; opacity: 0.96; margin-bottom: 16px; font-weight: 400; text-align: justify; text-justify: inter-word; }
+.about-card p { font-size: 0.96rem; line-height: 1.8; opacity: 0.96; margin-bottom: 16px; font-weight: 400; text-align: justify; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto; }
 .about-card p:last-child { margin-bottom: 0; }
 
 /* --- Text Titles --- */
@@ -243,7 +243,7 @@ section[id], footer[id] {
 .nilai-card:hover .nilai-icon i { transform: scale(1.1); }
 .nilai-content { text-align: left; }
 .nilai-content h4 { font-size: 1.05rem; margin-bottom: 4px; color: var(--dark-gray); font-weight: 700; }
-.nilai-content p { font-size: 0.875rem; color: var(--medium-gray); line-height: 1.6; font-weight: 400; }
+.nilai-content p { font-size: 0.875rem; color: var(--medium-gray); line-height: 1.6; font-weight: 400; text-align: left; }
 
 /* ========================================= */
 /* FOOTER SECTION        */
@@ -389,7 +389,7 @@ section[id], footer[id] {
     }
     .hero-overlay { background: linear-gradient(180deg, rgba(250,251,252,0.9) 0%, rgba(250,251,252,0.68) 55%, rgba(250,251,252,0.92) 100%); }
     
-    .hero-content { max-width: 100%; margin-bottom: 0; padding-right: 0; display: flex; flex-direction: column; align-items: center; }
+    .hero-content { flex: 0 0 auto; width: 100%; max-width: 100%; margin-bottom: 0; padding-right: 0; display: flex; flex-direction: column; align-items: center; }
     .hero-content h1 { text-align: center; width: 100%; }
     
     .typing-wrapper { width: 100%; margin: 0 auto 24px auto; max-width: 100%; display: flex; flex-direction: column; align-items: center; }
@@ -441,8 +441,8 @@ section[id], footer[id] {
     .mission-card { flex-direction: column; text-align: center; }
     .mission-number-box { min-width: 100%; padding: 12px; }
     .mission-number { font-size: 1.6rem; }
-    .mission-text-box { padding: 20px 18px; text-align: center; }
-    .mission-desc { text-align: center; font-size: 0.88rem; }
+    .mission-text-box { padding: 20px 18px; }
+    .mission-desc { text-align: left; font-size: 0.88rem; }
     
     .kompetensi-grid { gap: 16px; padding: 12px 4px 28px 4px; margin-top: 24px; }
     .kompetensi-card { flex: 0 0 265px; max-width: 265px; padding: 26px 22px; }
